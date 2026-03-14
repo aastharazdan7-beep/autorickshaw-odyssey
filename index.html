@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Autorickshaw Odyssey</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🚕 Autorickshaw Odyssey</h1>
+<p>Mumbai Traffic Reflex Simulator</p>
+</header>
+
+<div class="dashboard">
+
+<div class="card">
+<p>Distance</p>
+<h2 id="distance">0 m</h2>
+</div>
+
+<div class="card">
+<p>Points</p>
+<h2 id="points">100</h2>
+</div>
+
+<div class="card">
+<p>Traffic</p>
+<h2 id="traffic">Low</h2>
+</div>
+
+<div class="card">
+<p>High Score</p>
+<h2 id="highscore">0 m</h2>
+</div>
+
+</div>
+
+<div class="road" id="road">
+
+<div id="rickshaw" class="rickshaw">🚕</div>
+
+<div id="popup" class="popup"></div>
+
+<div id="gameOver" class="gameOver">
+<h2>Game Over</h2>
+<p>Distance Travelled: <span id="finalDistance"></span></p>
+<button onclick="restartGame()">Restart</button>
+</div>
+
+</div>
+
+<div class="controls">
+<button id="start">Start</button>
+<button id="pause">Pause</button>
+<button id="exit">Exit</button>
+</div>
+
+<button onclick="toggleRules()">Game Rules</button>
+
+<div id="rules" class="rules">
+
+<h3>Rewards</h3>
+<p>☕ Chai → +10</p>
+<p>🪙 Coin → +5</p>
+<p>🍪 Snacks → +15</p>
+<p>🚦 Green Signal → +20</p>
+<p>🧑‍💼 Passenger Pickup → +25</p>
+
+<h3>Obstacles</h3>
+<p>🐕 Dog → −20</p>
+<p>🚧 Construction → −30</p>
+<p>🛵 Traffic → −10</p>
+<p>🌧 Bad Weather → −15</p>
+
+<h3>Powerups</h3>
+<p>⚡ Speed Boost → Faster for 5 seconds</p>
+<p>🛡 Shield → No negative points for 10 seconds</p>
+
+<h3>Events</h3>
+<p>Poll Tax → −15 randomly</p>
+
+<h3>Traffic</h3>
+<p>Low / Medium / High traffic changes obstacle frequency</p>
+
+<p>You start with <b>100 points</b>. Game ends at <b>0 points</b>.</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
